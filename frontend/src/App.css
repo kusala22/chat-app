@@ -1,0 +1,120 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f1f5f9;
+}
+
+/* Container */
+.chat-container {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 20px;
+  border-radius: 16px;
+  background: white;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Message list */
+.message-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-height: 420px;
+  overflow-y: auto;
+  margin-bottom: 16px;
+}
+
+/* Wrapper for alignment */
+.message-wrapper {
+  display: flex;
+}
+
+/* Sent messages (right side) */
+.message-wrapper.sent {
+  justify-content: flex-end;
+}
+
+/* Received messages (left side) */
+.message-wrapper.received {
+  justify-content: flex-start;
+}
+
+/* Message bubble */
+.message-item {
+  max-width: 70%;
+  padding: 12px;
+  border-radius: 14px;
+  background: #e2e8f0;
+}
+
+/* Sent bubble (blue) */
+.message-wrapper.sent .message-item {
+  background: #2563eb;
+  color: white;
+}
+
+/* Pinned */
+.message-item.pinned {
+  border: 2px solid gold;
+}
+
+/* Deleted */
+.deleted {
+  color: #cbd5f5;
+  font-style: italic;
+}
+
+/* Row */
+.message-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Buttons */
+.actions {
+  display: flex;
+  gap: 6px;
+  margin-top: 6px;
+  justify-content: flex-end;
+}
+
+.actions button {
+  font-size: 11px;
+  padding: 4px 6px;
+  border-radius: 6px;
+  border: none;
+  background: rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+}
+
+/* Danger delete */
+.actions button:last-child {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+/* Input */
+.input-row {
+  display: flex;
+  gap: 10px;
+}
+
+.input-row input {
+  flex: 1;
+  border-radius: 10px;
+  padding: 12px;
+  border: 1px solid #d1d5db;
+}
+
+.input-row button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.input-row button:hover {
+  background: #1d4ed8;
+}
